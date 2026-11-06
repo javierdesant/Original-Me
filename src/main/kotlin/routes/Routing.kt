@@ -1,4 +1,4 @@
-package com.javierdesant
+package com.javierdesant.routes
 
 import io.ktor.server.application.*
 import io.ktor.server.response.*
