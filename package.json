@@ -1,0 +1,25 @@
+{
+  "name": "originalme",
+  "version": "1.0.0",
+  "description": "This project was created using the [Ktor Project Generator](https://start.ktor.io).",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev:css": "npx @tailwindcss/cli -i ./src/main/tailwindcss/input.css -o ./src/main/resources/static/css/app.css --watch",
+    "build:css": "npx @tailwindcss/cli -i ./src/main/tailwindcss/input.css -o ./src/main/resources/static/css/app.css --minify"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/javierdesant/Original-Me.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/javierdesant/Original-Me/issues"
+  },
+  "homepage": "https://github.com/javierdesant/Original-Me#readme",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
