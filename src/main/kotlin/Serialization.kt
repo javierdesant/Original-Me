@@ -2,11 +2,12 @@ package com.javierdesant
 
 import io.ktor.server.application.*
 import io.ktor.serialization.kotlinx.json.*
+import io.ktor.serialization.kotlinx.xml.*
 import io.ktor.server.plugins.contentnegotiation.*
-import io.ktor.server.plugins.contentnegotiation.ContentNegotiation
 
 fun Application.configureSerialization() {
     install(ContentNegotiation) {
         json()
+        xml()
     }
 }
