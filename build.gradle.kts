@@ -1,3 +1,4 @@
+import sun.jvmstat.monitor.MonitoredVmUtil.mainClass
 
 plugins {
     alias(libs.plugins.kotlin.jvm)
@@ -17,6 +18,7 @@ kotlin {
 }
 dependencies {
     implementation(ktorLibs.serialization.kotlinx.json)
+    implementation(libs.ktor.serialization.kotlinx.xml)
     implementation(ktorLibs.server.config.yaml)
     implementation(ktorLibs.server.contentNegotiation)
     implementation(ktorLibs.server.core)
